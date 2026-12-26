@@ -10,6 +10,7 @@ from app.core.config import Settings, get_settings
 @asynccontextmanager
 async def lifespan(_: FastAPI) -> AsyncIterator[None]:
     yield
+    
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
